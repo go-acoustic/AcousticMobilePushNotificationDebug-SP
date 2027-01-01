@@ -2,7 +2,7 @@
 // swift-tools-version:5.3
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 //
-// Copyright (C) 2026 Acoustic, L.P. All rights reserved.
+// Copyright (C) 2027 Acoustic, L.P. All rights reserved.
 //
 // NOTICE: This file contains material that is confidential and proprietary to
 // Acoustic, L.P. and/or other developers. No license is granted under any intellectual or
@@ -34,7 +34,7 @@ let package = Package(
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
         .binaryTarget(
             name: "AcousticMobilePushNotification",
-            url: "https://github.com/go-acoustic/Acoustic-Mobile-Push-iOS/releases/download/3.10.23/AcousticMobilePushNotification_XCFramework_Debug.zip",
-            checksum: "d25a232e7e629c1ffc6bc8862adbe9c41443c6e87014ae0f88d7ec2bd0ff3dee"),
+            url: "https://github.com/go-acoustic/Acoustic-Mobile-Push-iOS/releases/download/3.10.24/AcousticMobilePushNotification_XCFramework_Debug.zip",
+            checksum: "9ecbf2537d36898c34a6f7147576a091931a63cd4d57e7eebc52fd1f1d1fc55b"),
     ]
 )
